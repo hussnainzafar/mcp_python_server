@@ -20,7 +20,7 @@ pip install -r requirements.txt
 Start the server:
 
 ```bash
-python simple_mcp_server.py
+python mcp_server.py
 ```
 
 The server will run on `http://localhost:8082`
